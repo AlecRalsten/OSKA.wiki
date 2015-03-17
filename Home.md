@@ -34,4 +34,4 @@ Donate to 173210 on his page (http://173210.github.io/).
 
 Donate to Aliak at 
 Bitcoin Address: 1EBoz32qEg25BvHvGsYSirxJtjQ27Fvxz2
-https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=YGTZ2AL4D4B94
+Or [Paypal](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=YGTZ2AL4D4B94)
