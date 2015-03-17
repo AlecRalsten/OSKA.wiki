@@ -27,3 +27,7 @@ Write wiki. Wiki is necessary for a good project.
 * Tester
 
 See GBAtemp.net (http://gbatemp.net/threads/wip-open-source-kernel-access-on-3ds.383534/)
+
+* Millionaire
+
+Donate to 173210 on his page (http://173210.github.io/).
