@@ -15,18 +15,9 @@ along with this program.  If not, see <http://www.gnu.org/licenses/>.
 
 NO PIRACY AND NO PROPRIETARY!
 
+OSKA bootstrap development has suspended!
+
 We need your help!
-* Developer
-
-See issues (https://github.com/Aliak/OSKA/issues) and send pull-request.
-
-* Wiki Editor
-
-Write wiki. Wiki is necessary for a good project.
-
-* Tester
-
-See GBAtemp.net (http://gbatemp.net/threads/wip-open-source-kernel-access-on-3ds.383534/)
 
 * Millionaire
 
